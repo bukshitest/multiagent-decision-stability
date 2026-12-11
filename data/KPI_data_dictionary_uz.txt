@@ -1,0 +1,12 @@
+KPI VALIDATSIYASI UCHUN BO'SH EKSPORT SHABLONI (ma'lumot kiritilmagan)
+Har qator bitta qaror sikli, agent, kafedra va mezon uchun normalizatsiyalangan bahoni ifodalaydi.
+cycle_id — hisobot davri yoki qaror sikli, masalan, 2026Q1.
+source_id — ANA agent yoki baholash manbasining anonim kodi.
+alternative_id — kafedra yoki boshqa muqobil variantning anonim kodi.
+criterion_id — mezon kodi, bir xil variantlar va barcha agentlar uchun bir xil.
+normalized_score — [0,1] oralig'idagi foyda yo'nalishiga keltirilgan baho.
+normalization_lower, normalization_upper — normalizatsiyadan oldingi shkaladagi chegaralar, haqiqiy qoida bilan birga hujjatlashtiriladi.
+criterion_weight — musbat mezon vazni, har bir siklda jami 1.
+audit_reference_score — mustaqil audit yoki aniq ta'riflangan toza benchmark bahosi, mavjud bo'lmasa bo'sh qoldiriladi. Toza benchmark latent haqiqat emas.
+externally_justified_error_budget — mustaqil auditdan olingan xatolik chegarasi, asoslanmagan bo'lsa bo'sh qoldiriladi.
+Alohida hujjatda minimal ishonchli manbalar soni, ikkita xatolik chegarasi, ularning asoslanishi va normallashtirish algoritmi qayd qilinsin. 33 variant, 3 mezon va 3 agent uchun bitta siklda 297 qator kerak. Olti agent uchun 594 qator. FIO yoki xodim shaxsiy ma'lumotlari zarur emas. To'liq matritsa bo'lmasa, yetishmagan baholar o'zboshimchalik bilan to'ldirilmasin. Xom KPI yozuvlaridan normalizatsiyalangan baholarni qayta hisoblash uchun anonim manba bo'linishi va normalizatsiya kodi ham saqlansin.
