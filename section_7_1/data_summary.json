@@ -1,0 +1,81 @@
+{
+ "teachers": 1087,
+ "departments": 35,
+ "faculties": 10,
+ "group_sizes": [
+  171,
+  390,
+  526
+ ],
+ "group_dept_coverage": [
+  32,
+  35,
+  35
+ ],
+ "empty_cells": 3,
+ "small_cells_le2": 8,
+ "rate_counts": {
+  "1.0": 540,
+  "0.5": 377,
+  "0.25": 149,
+  "0.75": 19,
+  "0.3": 2
+ },
+ "raw_min": [
+  1.75,
+  0.0,
+  0.0
+ ],
+ "raw_max": [
+  123.0,
+  11.5,
+  10.829
+ ],
+ "criteria": {
+  "research": [
+   "Web of science bazasida indekslangan maqolalar",
+   "Maqola Scopus",
+   "Scopus h-indeks",
+   "OAK jurnali maqolasi (respublika/xalqaro)",
+   "OAKda qayd etilmagan maqolalar (respublika/xalqaro)",
+   "Konfrensiya materiallari (Tezis)",
+   "Patent",
+   "Monografiya",
+   "Dasturiy mahsulot (DGU)",
+   "Hisobot yilida ilmiy daraja/unvon olgan",
+   "Davlat grantlari",
+   "Xo‘jalik shartnoma"
+  ],
+  "teaching": [
+   "O‘quv adabiyotlari (darslik/qo‘llanma)",
+   "Talaba yutuqlari",
+   "Bitiruvchilar bandligini monitoringi",
+   "Kuratorlik faoliyati"
+  ],
+  "international": [
+   "Xorijiy OTMda dars o‘tish",
+   "Chet tilida fan o‘qitish",
+   "Xorijiy til bilish darajasi",
+   "Xorijiy OTM magistratura diplomi",
+   "Xorijiy grantlar",
+   "QS World University Rankings so‘rovnomada korxonalar hamda mahalliy va xorijiy professor-o‘qituvchilarni jalb etish"
+  ]
+ },
+ "excluded": [
+  "Boshqa ma’naviy-ma’rifiy tadbirlar",
+  "Universitet miqyosida ma’naviy tadbirlar",
+  "Milliy qadriyatlarga bag'ishlangan tadbirlar",
+  "Sport tadbirlari",
+  "Profilaktika kuni tadbirlari",
+  "Konstitutsiya kuniga bag'ishlangan tadbirlari",
+  "Do`ppi chellenji tadbirlari",
+  "Sog`lom turmush tarzi tadbirlari",
+  "Kafedra kuni tadbirlari",
+  "Siyosiy ma`rifat soati",
+  "Ma`rifat soat tadbirlari",
+  "5 million sun'iy intellekt yetakchilari sertifikati (talaba)",
+  "5 million sun'iy intellekt yetakchilari sertifikati",
+  "Ilmiy daraja/unvon mavjudligi",
+  "Endowment fondiga pul mablag’larini jalb etish"
+ ]
+}
